@@ -11,7 +11,7 @@ TagManager:
   - 
   - Water
   - UI
-  - 
+  - Particles
   - 
   - 
   - 
@@ -38,14 +38,17 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: Background
+    uniqueID: 3878971497
+    locked: 0
   - name: UI
     uniqueID: 3429200343
     locked: 0
+  - name: Particles
+    uniqueID: 3296512113
+    locked: 0
   - name: Default
     uniqueID: 0
-    locked: 0
-  - name: Background
-    uniqueID: 3878971497
     locked: 0
   m_RenderingLayers:
   - Default
