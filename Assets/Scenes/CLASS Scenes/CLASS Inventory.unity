@@ -1665,6 +1665,10 @@ MonoBehaviour:
     RefIds:
     - rid: -2
       type: {class: , ns: , asm: }
+    - rid: 157026795942576128
+      type: {class: 'Provider2DCache`1[[UnityEngine.Rendering.Universal.Light2DProvider, Unity.RenderPipelines.Universal.2D.Runtime]]', ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data:
+        m_Cache: []
     - rid: 1503934666798792704
       type: {class: Light2DProviderSources, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data:
@@ -1672,7 +1676,7 @@ MonoBehaviour:
         m_SelectedSource:
           rid: -2
         m_Provider2DCache:
-          rid: -2
+          rid: 157026795942576128
 --- !u!4 &619394802
 Transform:
   m_ObjectHideFlags: 0
@@ -2040,8 +2044,8 @@ RectTransform:
   m_Father: {fileID: 95098309}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -70, y: -140}
+  m_AnchorMax: {x: 0.9265455, y: 0.7553158}
+  m_AnchoredPosition: {x: 11, y: -140}
   m_SizeDelta: {x: 460, y: 460}
   m_Pivot: {x: 1, y: 1}
 --- !u!222 &741985189
